@@ -37,7 +37,7 @@ const projects = [
       { name: "Paystack" },
       { name: "Google Maps API" },
     ],
-    image: "/assets/work/La-Planta.png",
+    image: "/assets/work/La-planta.png",
     live: "https://la-planta-gules.vercel.app/",
     github: "https://github.com/David-Toas/La-planta/tree/main/frontend",
   },
