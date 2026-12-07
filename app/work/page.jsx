@@ -21,6 +21,28 @@ import WorkSliderBtns from "@/components/WorkSliderBtns";
 const projects = [
   {
     num: "01",
+    category: "FullStack & Telematics Project",
+    title: "La Planta Prime",
+    description:
+      "La Planta Prime is a luxury fleet charter, executive chauffeur dispatch, and real-time GPS telematics platform built for VIP mobility in Nigeria. It features live vehicle tracking over TCP/GPRS and SMS fallback, Paystack payment settlement, automated PDF reservation passes with QR verification, and a dedicated operations dashboard powered by role-based access control.",
+    stack: [
+      { name: "Next.js" },
+      { name: "Tailwind.css" },
+      { name: "React.js" },
+      { name: "JavaScript" },
+      { name: "TypeScript" },
+      { name: "Node.js" },
+      { name: "Express.js" },
+      { name: "Supabase" },
+      { name: "Paystack" },
+      { name: "Google Maps API" },
+    ],
+    image: "/assets/work/La-Planta.png",
+    live: "https://la-planta-gules.vercel.app/",
+    github: "https://github.com/David-Toas/La-planta/tree/main/frontend",
+  },
+  {
+    num: "02",
     category: "Fullstack",
     title: "Media-Buyer",
     description:
@@ -35,40 +57,24 @@ const projects = [
     live: "https://www.media-buyer.net/",
     github: "https://github.com/David-Toas/second-copy-clone",
   },
-  // {
-  //   num: "01",
-  //   category: "Frontend",
-  //   title: "Roomfit",
-  //   description:
-  //     "RoomFit is a modern fitness and wellness platform designed to help users stay active and achieve their fitness goals from the comfort of their homes. The application provides access to a curated library of bodyweight workouts and exercise routines that require little to no equipment, making fitness more accessible regardless of location or experience level. Built with a clean, responsive interface, RoomFit enables users to easily discover exercises, follow guided workout plans, and maintain a consistent training routine. The platform promotes convenient, flexible, and effective home-based fitness for individuals seeking a healthier lifestyle.",
-  //   stack: [
-  //     { name: "Next.js" },
-  //     { name: "Tailwind.css" },
-  //     { name: "React.js" },
-  //   ],
-  //   image: "/assets/work/room.png",
-  //   live: "https://hoobank-ebon-seven.vercel.app/",
-  //   github: "https://github.com/David-Toas/Hoobank",
-  // },
-  // {
-  //   num: "02",
-  //   category: "Backend",
-  //   title: "Roomfit-Backend",
-  //   description:
-  //     "RoomFit is a fitness and wellness platform designed to help users stay active by providing personalized workout routines and exercise plans that can be performed from the comfort of their homes. The backend powers user authentication, workout management, progress tracking, and personalized fitness recommendations, ensuring a seamless and engaging fitness experience. Built with a scalable API architecture and integrated cloud services, the platform efficiently manages user data, exercise content, and fitness progress across devices. This project showcases expertise in backend development, database design, authentication systems, and building reliable APIs for health and fitness applications.",
-  //   stack: [
-  //     { name: "Node.js" },
-  //     { name: "Express.js" },
-  //     { name: "JavaScript" },
-  //     { name: "MongoDB" },
-  //     { name: "Swagger" },
-  //   ],
-  //   image: "/assets/work/roomfit-backend.png",
-  //   live: "https://roomfit-backend.vercel.app/",
-  //   github: "https://github.com/David-Toas/Roomfit-Backend",
-  // },
   {
-    num: "02",
+    num: "03",
+    category: "Fullstack",
+    title: "Media-Buyer",
+    description:
+      "Built a high-converting media buying platform that streamlines the process of obtaining professional advertising strategies and campaign plans. The application features a modern, conversion-focused landing page, service showcase, lead-capture workflows, and responsive user experience designed to help businesses connect with expert media buyers efficiently. Developed with a strong emphasis on performance, clean UI/UX, and scalable frontend architecture, delivering a seamless experience across desktop and mobile devices. The project demonstrates expertise in modern web development, responsive design, and marketing-focused product implementation.",
+    stack: [
+      { name: "Next.js" },
+      { name: "Tailwind.css" },
+      { name: "React.js" },
+      { name: "JavaScript" },
+    ],
+    image: "/assets/work/media.png",
+    live: "https://www.media-buyer.net/",
+    github: "https://github.com/David-Toas/second-copy-clone",
+  },
+  {
+    num: "04",
     category: "Backend",
     title: "Phoenix NGO",
     description:
@@ -85,7 +91,7 @@ const projects = [
     github: "https://github.com/David-Toas/NGO-Management-System",
   },
   {
-    num: "03",
+    num: "05",
     category: "Frontend",
     title: "GemCommerce",
     description:
@@ -100,7 +106,7 @@ const projects = [
     github: "https://github.com/David-Toas/GemCommerce",
   },
   {
-    num: "04",
+    num: "06",
     category: "Frontend",
     title: "Hoobank",
     description:
@@ -115,7 +121,7 @@ const projects = [
     github: "https://github.com/David-Toas/Hoobank",
   },
   {
-    num: "05",
+    num: "07",
     category: "FullStack",
     title: "Tinkteq",
     description:
@@ -131,7 +137,7 @@ const projects = [
     github: "https://github.com/David-Toas/Tinkteq",
   },
   {
-    num: "06",
+    num: "08",
     category: "Frontend",
     title: "Toas Shop",
     description:
@@ -146,7 +152,7 @@ const projects = [
     github: "https://github.com/David-Toas/e_commerce_website",
   },
   {
-    num: "07",
+    num: "09",
     category: "Frontend",
     title: "Elevault",
     description:
@@ -157,7 +163,7 @@ const projects = [
     github: "https://github.com/David-Toas/Elevault",
   },
   {
-    num: "08",
+    num: "10",
     category: "Frontend",
     title: "Edusity",
     description:
@@ -169,7 +175,7 @@ const projects = [
   },
 
   {
-    num: "09",
+    num: "11",
     category: "Frontend",
     title: "Homeland",
     description:
